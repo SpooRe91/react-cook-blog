@@ -21,7 +21,7 @@
     "request": "^2.88.2",
     "semver": "^7.6.3",
     "uuid": "^10.0.0",
-    "vm2": "^3.9.19",
+    "vm2": "^3.12.2",
     "word-wrap": "^1.2.5",
     "ws": "^8.18.0",
     "yaml": "^2.5.1"
@@ -37,5 +37,10 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "overrides": {
+    "faye-websocket": {
+      "websocket-driver": "0.8.3"
+    }
+  }
 }
